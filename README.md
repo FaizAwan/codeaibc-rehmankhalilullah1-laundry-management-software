@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-laundry-management-software
-Laundry-Management-Software by Rehman Khalilullah
+# Laundry-Management-Software
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/laundry-management-software/
